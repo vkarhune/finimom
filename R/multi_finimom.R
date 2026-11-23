@@ -129,7 +129,7 @@ multi_finimom <- function(beta, se, eaf, R,
       niter = niter, burnin = burnin, seed = seed, excl.burnin = TRUE,
       a0 = a0, b0 = b0, inds0 = inds0, standardize = standardize,
       verbose = verbose, clump = clump, clump_r2 = clump_r2, check_ld = check_ld,
-      ala = TRUE,
+      ala = TRUE, Cmatmethod = Cmatmethod,
       h2cap = h2cap, num_eigen = num_eigen, lam = cprior, collinear = collinear, zeta = zeta
     )
 

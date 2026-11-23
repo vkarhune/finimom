@@ -31,7 +31,7 @@ posterior_samples_multitrait <- function(
     maxsize, tau0, r0, niter, burnin, p, seed = 456, excl.burnin = TRUE,
     a0 = 1, b0 = NULL, inds0 = NULL, standardize = NULL,
     verbose = TRUE, clump = TRUE, clump_r2 = 0.99^2, check_ld = FALSE,
-    Cmatmethod = "tcor",
+    Cmatmethod = NULL,
     num_eigen,
     ala = NULL, h2cap = NULL, lam = NULL, collinear = collinear, zeta = zeta){
 

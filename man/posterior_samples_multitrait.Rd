@@ -29,14 +29,13 @@ posterior_samples_multitrait(
   clump = TRUE,
   clump_r2 = 0.99^2,
   check_ld = FALSE,
-  Cmatmethod = "tcor",
+  Cmatmethod = NULL,
   num_eigen,
   ala = NULL,
   h2cap = NULL,
   lam = NULL,
   collinear = collinear,
-  zeta = zeta,
-  signcheck
+  zeta = zeta
 )
 }
 \arguments{
