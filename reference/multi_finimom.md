@@ -39,8 +39,7 @@ multi_finimom(
   collinear = sqrt(0.9),
   zeta = NULL,
   Cmatmethod = "tcor",
-  num_eigen = NULL,
-  signcheck = FALSE
+  num_eigen = NULL
 )
 ```
 
