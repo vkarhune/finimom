@@ -144,7 +144,9 @@ posterior_samples_multitrait <- function(
   }
 
   if(Cmatmethod %in% "nullcor"){
-    rho_null <- stats::cor(unname(as.data.frame(z)))
+    zd <- as.matrix(unname(as.data.frame(z)))
+    zd <- zd[apply(abs(as.matrix(zd)), 1, max) < 2,]
+    rho_null <- stats::cor(zd)
     CkR <- create_Cmatrix(rho_null) %x% R
   }
 
